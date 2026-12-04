@@ -36,7 +36,9 @@ AdClear 不是破解 App，也没有改动别人的程序。它只用安卓系�
 
 ## 下载
 
-安装包放这里了：[AdClear.apk](/downloads/AdClear.apk)（约 11 MB，支持 Android 8.0 及以上）。
+安装包放这里了：<a href="/downloads/AdClear.apk" download="AdClear.apk">下载 AdClear.apk</a>（约 11 MB，支持 Android 8.0 及以上）。
+
+手机上会存进系统的「下载」目录；电脑上会存进浏览器默认的下载文件夹，一般也是「下载」。存到哪儿由浏览器决定，网页本身没法指定路径。
 
 目前还是测试版，装上后按下面的步骤开权限就行。安装时系统如果提示「未知来源」，允许一下就好。
 
