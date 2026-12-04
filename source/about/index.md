@@ -27,6 +27,4 @@ comments: true
 
 ---
 
-<img src="/img/avatar.jpg" width="240" alt="本站形象大使（本尊出镜）" style="border-radius:12px;"/>
-
-*本站形象大使：本尊出镜* 🍓
+<img src="/img/avatar.jpg" width="240" alt="Mocen_Bear" style="border-radius:12px;"/>
