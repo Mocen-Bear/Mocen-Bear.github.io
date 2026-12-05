@@ -58,7 +58,7 @@ AdClear 不是破解 App，也没有改动别人的程序。它只用安卓系�
 
 ## 它是开源的
 
-AdClear 是开源非盈利项目，GPL-3.0 许可，具体代码可以来我的 [GitHub 仓库](https://github.com/Mocen-Bear)查看。它不破解会员、不动别人内容、不绕过付费墙，只处理那个挡路的广告展示层。
+AdClear 是开源非盈利项目，GPL-3.0 许可，具体代码可以来我的 [GitHub 仓库](https://github.com/Mocen-Bear/AdClear)查看。它不破解会员、不动别人内容、不绕过付费墙，只处理那个挡路的广告展示层。
 
 欢迎在留言区提出优化建议。
 
