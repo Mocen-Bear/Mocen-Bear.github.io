@@ -1,5 +1,5 @@
 ---
-title: MagicLink 项目大概是啥
+title: 基于 ESP32 的无线调试器
 date: 2026-12-29 18:00:00
 tags:
   - 开发板
